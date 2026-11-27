@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d3a">
+  <meta name="description" content="Estuda+ — sua plataforma de estudos para o ENEM e vestibulares.">
+  <title>Estuda+ | Plataforma de Estudos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home">
+        <span class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+        <span>Estuda<span class="brand-plus">+</span></span>
+      </a>
+
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav class="navigation">
+        <button class="nav-item active" data-page="home">
+          <i class="fa-solid fa-house"></i> Início
+        </button>
+        <button class="nav-item" data-page="subjects">
+          <i class="fa-solid fa-book-open"></i> Matérias
+        </button>
+        <button class="nav-item" data-page="exercises">
+          <i class="fa-solid fa-pen-to-square"></i> Exercícios
+        </button>
+        <button class="nav-item" data-page="favorites">
+          <i class="fa-regular fa-heart"></i> Favoritos
+        </button>
+        <button class="nav-item" data-page="progress">
+          <i class="fa-solid fa-chart-line"></i> Meu progresso
+        </button>
+        <button class="nav-item" data-page="about">
+          <i class="fa-solid fa-circle-info"></i> Sobre
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="study-tip">
+          <i class="fa-solid fa-lightbulb"></i>
+          <strong>Dica de estudo</strong>
+          <p>Pequenos passos todos os dias levam a grandes conquistas.</p>
+        </div>
+        <button class="nav-item" id="themeToggle">
+          <i class="fa-solid fa-moon"></i> <span>Alternar tema</span>
+        </button>
+        <div class="user-profile">
+          <div class="avatar">E</div>
+          <div><strong>Estudante</strong><small>Minha conta</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="breadcrumb">Estuda+ <span>/</span> <strong id="breadcrumb">Início</strong></div>
+        <div class="top-actions">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="globalSearch" placeholder="Pesquisar matérias e conteúdos..." autocomplete="off">
+            <kbd>Buscar</kbd>
+            <div class="search-results" id="searchResults"></div>
+          </div>
+          <button class="icon-button" id="topTheme" aria-label="Alternar tema">
+            <i class="fa-regular fa-moon"></i>
+          </button>
+        </div>
+      </header>
+
+      <section class="page-content" id="pageContent" aria-live="polite">
+        <div class="loading">Preparando seus estudos...</div>
+      </section>
+
+      <footer>© 2026 Estuda+ · Aprender transforma o futuro.</footer>
+    </main>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- MODAL DE CONTEÚDO DETALHADO -->
+  <div id="contentModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
